@@ -1,0 +1,33 @@
+# AntiSpam Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Spam protection
+spam:
+  enabled: true
+  delay: 2
+  max-repeats: 3
+  max-caps: 80
+  max-length: 200
+  
+# Flood protection
+flood:
+  enabled: true
+  max-messages: 5
+  time-window: 10
+  
+# Actions
+actions:
+  warn: true
+  mute: true
+  kick: false
+  ban: false
+  
+# Commands
+commands:
+  antispam: "as"
+  mute: "mute"
+  unmute: "unmute"

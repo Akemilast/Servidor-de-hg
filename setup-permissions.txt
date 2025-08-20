@@ -1,0 +1,65 @@
+# Comandos para configurar grupos de permissão
+# Execute estes comandos no console do servidor após iniciar
+
+# Criar grupos
+/lp creategroup admin
+/lp creategroup mod
+/lp creategroup vip
+/lp creategroup youtuber
+/lp creategroup default
+
+# Configurar heranças
+/lp group admin inherit add mod
+/lp group mod inherit add vip
+/lp group vip inherit add default
+
+# Permissões do grupo ADMIN
+/lp group admin permission set *
+/lp group admin permission set luckperms.*
+/lp group admin meta addprefix 1000 "&4[ADMIN] "
+
+# Permissões do grupo MOD
+/lp group mod permission set essentials.*
+/lp group mod permission set worldguard.*
+/lp group mod permission set hungergames.moderate
+/lp group mod permission set hungergames.admin
+/lp group mod permission set coreprotect.*
+/lp group mod meta addprefix 900 "&6[MOD] "
+
+# Permissões do grupo VIP
+/lp group vip permission set essentials.fly
+/lp group vip permission set essentials.feed
+/lp group vip permission set essentials.heal
+/lp group vip permission set hungergames.kit.vip
+/lp group vip meta addprefix 800 "&a[VIP] "
+
+# Permissões do grupo YOUTUBER
+/lp group youtuber permission set essentials.fly
+/lp group youtuber permission set essentials.gamemode
+/lp group youtuber permission set hungergames.spectate
+/lp group youtuber meta addprefix 850 "&5[YT] "
+
+# Permissões do grupo DEFAULT
+/lp group default permission set hungergames.join
+/lp group default permission set hungergames.leave
+/lp group default permission set hungergames.stats
+/lp group default permission set essentials.spawn
+/lp group default permission set essentials.tpa
+/lp group default permission set essentials.tpaccept
+/lp group default permission set essentials.tpdeny
+/lp group default permission set essentials.home
+/lp group default permission set essentials.sethome
+/lp group default meta addprefix 100 "&7[PLAYER] "
+
+# Definir grupo padrão
+/lp group default setweight 100
+/lp group vip setweight 800
+/lp group youtuber setweight 850
+/lp group mod setweight 900
+/lp group admin setweight 1000
+
+# Exemplo de como dar grupo a um jogador:
+# /lp user <nome_do_jogador> group add admin
+# /lp user <nome_do_jogador> group add mod
+# /lp user <nome_do_jogador> group add vip
+# /lp user <nome_do_jogador> group add youtuber

@@ -1,0 +1,58 @@
+# Essentials Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Chat settings
+chat:
+  enabled: true
+  format: "&7[&b{prefix}&7] &f{player}&7: &f{message}"
+  
+# Economy settings
+economy:
+  enabled: true
+  currency: "Coins"
+  starting-balance: 1000
+  
+# Commands
+commands:
+  home: "home"
+  sethome: "sethome"
+  delhome: "delhome"
+  tpa: "tpa"
+  tpahere: "tpahere"
+  tpaccept: "tpaccept"
+  tpdeny: "tpdeny"
+  spawn: "spawn"
+  setspawn: "setspawn"
+  kit: "kit"
+  give: "give"
+  item: "item"
+  enchant: "enchant"
+  repair: "repair"
+  heal: "heal"
+  feed: "feed"
+  fly: "fly"
+  god: "god"
+  vanish: "vanish"
+  gamemode: "gamemode"
+  time: "time"
+  weather: "weather"
+  clear: "clear"
+  kick: "kick"
+  ban: "ban"
+  unban: "unban"
+  mute: "mute"
+  unmute: "unmute"
+  warn: "warn"
+  unwarn: "unwarn"
+  tempban: "tempban"
+  tempbanip: "tempbanip"
+  unbanip: "unbanip"
+  banip: "banip"
+  tempban: "tempban"
+  tempbanip: "tempbanip"
+  unbanip: "unbanip"
+  banip: "banip"

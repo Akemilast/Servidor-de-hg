@@ -1,0 +1,70 @@
+# WorldGuard Configuration
+
+# Protection settings
+protection:
+  enabled: true
+  max-claim-volume: 1000000
+  max-claim-area: 10000
+  
+# World settings
+worlds:
+  world:
+    build: false
+    use: false
+    interact: false
+    damage-animals: false
+    pvp: true
+    sleep: false
+    tnt: false
+    lighter: false
+    vehicle-place: false
+    vehicle-destroy: false
+    vehicle-use: false
+    item-frame: false
+    painting: false
+    levers: false
+    buttons: false
+    pressure-plates: false
+    doors: false
+    trapdoors: false
+    gates: false
+    containers: false
+    crafting: false
+    enchanting: false
+    anvils: false
+    beds: false
+    respawn-anchors: false
+    portals: false
+    teleport: false
+    invincible: false
+    fall-damage: true
+  hg_arena:
+    build: false
+    use: false
+    interact: false
+    damage-animals: false
+    pvp: true
+    sleep: false
+    tnt: false
+    lighter: false
+    vehicle-place: false
+    vehicle-destroy: false
+    vehicle-use: false
+    item-frame: false
+    painting: false
+    levers: false
+    buttons: false
+    pressure-plates: false
+    doors: false
+    trapdoors: false
+    gates: false
+    containers: false
+    crafting: false
+    enchanting: false
+    anvils: false
+    beds: false
+    respawn-anchors: false
+    portals: false
+    teleport: false
+    invincible: false
+    fall-damage: true

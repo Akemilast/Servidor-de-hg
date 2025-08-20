@@ -1,0 +1,23 @@
+# EssentialsChat Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Chat settings
+chat:
+  enabled: true
+  format: "&7[&b{prefix}&7] &f{player}&7: &f{message}"
+  group-formats:
+    admin: "&7[&cAdmin&7] &c{player}&7: &f{message}"
+    mod: "&7[&6Mod&7] &6{player}&7: &f{message}"
+    vip: "&7[&aVIP&7] &a{player}&7: &f{message}"
+    youtuber: "&7[&5YT&7] &5{player}&7: &f{message}"
+    default: "&7[&bPlayer&7] &f{player}&7: &f{message}"
+  
+# Commands
+commands:
+  chat: "chat"
+  mute: "mute"
+  unmute: "unmute"

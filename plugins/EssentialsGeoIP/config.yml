@@ -1,0 +1,15 @@
+# EssentialsGeoIP Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Database settings
+database:
+  type: "maxmind"
+  file: "GeoLite2-City.mmdb"
+  
+# Commands
+commands:
+  geoip: "geoip"

@@ -1,0 +1,62 @@
+# LuckPerms Configuration File
+
+# The name of the server, used for server-specific permissions
+server: "hg"
+
+# Define prefix and suffix nodes for chat formatting
+meta-formatting:
+  prefix:
+    format: "&7[&b{prefix}&7] "
+    if-not-set: "&7[&bPlayer&7] "
+  suffix:
+    format: " &7[&b{suffix}&7]"
+    if-not-set: ""
+
+# Storage settings
+storage-method: h2
+
+# H2 database settings
+data:
+  address: 127.0.0.1
+  database: minecraft
+  username: root
+  password: ''
+  table-prefix: 'luckperms_'
+  connection-pool-size: 3
+  connection-pool-test-query: 'SELECT 1'
+
+# Messaging settings
+messaging-service: none
+
+# Auto-op settings
+auto-op: false
+
+# Vault settings
+vault:
+  enabled: true
+  server: "hg"
+  include-global: true
+  include-global-world: true
+  use-vault-server: false
+  vault-server: "hg"
+
+# Context settings
+contexts:
+  server: true
+  world: true
+  temporary-add: true
+  temporary-check: true
+
+# Logging settings
+logging:
+  enabled: true
+  level: INFO
+  max-entries: 150
+  include-arguments: true
+  include-connections: true
+  include-notifications: true
+  include-sessions: true
+  include-stack-traces: true
+  include-sync: true
+  log-notify: true
+  save-every: 5

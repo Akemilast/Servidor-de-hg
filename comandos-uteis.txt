@@ -1,0 +1,154 @@
+# COMANDOS ÚTEIS PARA ADMINISTRAÇÃO DO SERVIDOR HG
+
+## COMANDOS DE PERMISSÃO (/tag)
+
+### Dar tag Admin:
+/lp user <nome> group add admin
+
+### Dar tag Mod:
+/lp user <nome> group add mod
+
+### Dar tag VIP:
+/lp user <nome> group add vip
+
+### Dar tag YouTuber:
+/lp user <nome> group add youtuber
+
+### Remover tag:
+/lp user <nome> group remove <grupo>
+
+### Ver grupos de um jogador:
+/lp user <nome> info
+
+## COMANDOS DE HUNGER GAMES
+
+### Iniciar jogo:
+/hg start
+
+### Parar jogo:
+/hg stop
+
+### Forçar início:
+/hg forcestart
+
+### Teleportar para arena:
+/hg arena
+
+### Recarregar configuração:
+/hg reload
+
+## COMANDOS DE MODERAÇÃO
+
+### Banir jogador:
+/ban <nome> <motivo>
+
+### Desbanir jogador:
+/unban <nome>
+
+### Mutar jogador:
+/mute <nome> <tempo> <motivo>
+
+### Desmutar jogador:
+/unmute <nome>
+
+### Kickar jogador:
+/kick <nome> <motivo>
+
+### Ver histórico de punições:
+/history <nome>
+
+## COMANDOS ESSENCIAIS
+
+### Teleportar para jogador:
+/tp <nome>
+
+### Teleportar jogador para você:
+/tp <nome> <destino>
+
+### Modo de jogo:
+/gamemode <modo> <jogador>
+
+### Dar item:
+/give <jogador> <item> <quantidade>
+
+### Tempo:
+/time set <dia/noite/0-24000>
+
+### Clima:
+/weather <clear/rain/thunder> <duração>
+
+### Spawn:
+/setspawn - Definir spawn
+/spawn - Ir para spawn
+
+## COMANDOS DE PROTEÇÃO
+
+### WorldGuard:
+/rg define <nome> - Criar região
+/rg addmember <região> <jogador> - Adicionar membro
+/rg addowner <região> <jogador> - Adicionar dono
+/rg flag <região> <flag> <valor> - Definir flag
+
+### CoreProtect:
+/co i - Ativar inspetor
+/co lookup <jogador> - Ver ações do jogador
+/co rollback u:<jogador> t:<tempo> - Reverter ações
+
+## COMANDOS DE SERVIDOR
+
+### Parar servidor:
+/stop
+
+### Recarregar plugins:
+/reload
+
+### Ver plugins:
+/plugins
+
+### Ver TPS:
+/tps
+
+### Ver RAM:
+/gc
+
+## KITS RECOMENDADOS
+
+### Kit Admin:
+- Diamond Sword (Sharpness V)
+- Diamond Armor (Protection IV)
+- Bow (Power V, Infinity)
+- Golden Apple x64
+- Arrow x1
+
+### Kit Mod:
+- Iron Sword (Sharpness III)
+- Iron Armor (Protection II)
+- Bow (Power III)
+- Golden Apple x32
+
+### Kit VIP:
+- Iron Sword
+- Leather Armor
+- Bow
+- Golden Apple x16
+- Food x32
+
+## DICAS DE ADMINISTRAÇÃO
+
+1. Sempre faça backup antes de mudanças importantes
+2. Monitore logs regularmente
+3. Use /co i para investigar grief
+4. Configure spawn protection
+5. Teste comandos em mundo de testes primeiro
+6. Mantenha plugins atualizados
+7. Configure anti-cheat adequadamente
+8. Use whitelist se necessário
+
+## CONFIGURAÇÃO INICIAL
+
+1. Execute setup-permissions.txt
+2. Configure spawn point
+3. Crie arena de HG
+4. Configure proteções
+5. Teste todos os sistemas
+6. Configure backup automático

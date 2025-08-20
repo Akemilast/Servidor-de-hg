@@ -1,0 +1,21 @@
+# EssentialsSpawn Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Spawn settings
+spawn:
+  enabled: true
+  world: "world"
+  x: 0
+  y: 64
+  z: 0
+  yaw: 0
+  pitch: 0
+  
+# Commands
+commands:
+  spawn: "spawn"
+  setspawn: "setspawn"

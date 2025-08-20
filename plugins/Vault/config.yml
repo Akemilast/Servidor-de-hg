@@ -1,0 +1,24 @@
+# Vault Configuration
+
+# Economy settings
+economy:
+  enabled: true
+  currency: "Coins"
+  starting-balance: 1000
+  max-balance: 999999999
+  
+# Permissions settings
+permissions:
+  enabled: true
+  superperms: true
+  
+# Chat settings
+chat:
+  enabled: true
+  format: "&7[&b{prefix}&7] &f{player}&7: &f{message}"
+  
+# Commands
+commands:
+  balance: "bal"
+  pay: "pay"
+  economy: "eco"

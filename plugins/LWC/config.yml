@@ -1,0 +1,21 @@
+# LWC Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Protection settings
+protection:
+  enabled: true
+  chests: true
+  doors: true
+  furnaces: true
+  dispensers: true
+  hoppers: true
+  
+# Commands
+commands:
+  lock: "lock"
+  unlock: "unlock"
+  info: "info"

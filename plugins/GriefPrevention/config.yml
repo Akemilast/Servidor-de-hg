@@ -1,0 +1,28 @@
+# GriefPrevention Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Claim settings
+claims:
+  enabled: true
+  max-claims: 10
+  max-claim-area: 10000
+  max-claim-volume: 1000000
+  
+# Protection settings
+protection:
+  enabled: true
+  build: true
+  interact: true
+  access: true
+  container: true
+  
+# Commands
+commands:
+  claim: "claim"
+  abandon: "abandon"
+  trust: "trust"
+  untrust: "untrust"

@@ -1,0 +1,39 @@
+# Hunger Games Configuration
+
+# Game settings
+game:
+  min-players: 2
+  max-players: 50
+  countdown: 30
+  game-time: 1800
+  grace-period: 60
+  
+# Arena settings
+arena:
+  name: "HG_Arena"
+  world: "world"
+  spawn-radius: 100
+  border-radius: 500
+  
+# Loot settings
+loot:
+  chest-refill: 300
+  tier1-chance: 70
+  tier2-chance: 25
+  tier3-chance: 5
+  
+# Messages
+messages:
+  prefix: "&8[&cHG&8] "
+  game-start: "&aO jogo comecou! Boa sorte!"
+  game-end: "&cO jogo terminou!"
+  player-death: "&c{player} foi eliminado!"
+  winner: "&6{player} venceu o Hunger Games!"
+  
+# Commands
+commands:
+  join: "hg join"
+  leave: "hg leave"
+  start: "hg start"
+  stop: "hg stop"
+  stats: "hg stats"

@@ -1,0 +1,18 @@
+# EssentialsAntiGrief Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  
+# Protection settings
+protection:
+  enabled: true
+  build: false
+  use: false
+  interact: false
+  damage: false
+  
+# Commands
+commands:
+  antigrief: "antigrief"

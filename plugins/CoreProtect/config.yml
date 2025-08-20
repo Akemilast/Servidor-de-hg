@@ -1,0 +1,41 @@
+# CoreProtect Configuration
+
+# Database settings
+database:
+  type: "sqlite"
+  mysql:
+    host: "localhost"
+    port: 3306
+    name: "coreprotect"
+    user: "root"
+    password: ""
+  sqlite:
+    file: "coreprotect.db"
+    
+# Logging settings
+logging:
+  enabled: true
+  block-break: true
+  block-place: true
+  block-interact: true
+  item-use: true
+  item-drop: true
+  item-pickup: true
+  player-death: true
+  player-join: true
+  player-quit: true
+  player-chat: true
+  player-command: true
+  player-move: true
+  player-teleport: true
+  
+# Performance settings
+performance:
+  max-rollback: 10000
+  max-restore: 10000
+  max-lookup: 10000
+  
+# Commands
+commands:
+  co: true
+  coreprotect: true

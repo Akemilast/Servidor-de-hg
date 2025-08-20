@@ -1,0 +1,41 @@
+# AntiCheat Configuration
+
+# General settings
+general:
+  enabled: true
+  debug: false
+  log-violations: true
+  
+# Check settings
+checks:
+  speed:
+    enabled: true
+    max-speed: 1.5
+    action: "kick"
+  fly:
+    enabled: true
+    max-fly: 0.5
+    action: "kick"
+  reach:
+    enabled: true
+    max-reach: 3.5
+    action: "kick"
+  killaura:
+    enabled: true
+    max-angle: 180
+    action: "kick"
+  autoclick:
+    enabled: true
+    max-cps: 20
+    action: "kick"
+    
+# Actions
+actions:
+  kick: "kick"
+  ban: "ban"
+  warn: "warn"
+  
+# Commands
+commands:
+  anticheat: "ac"
+  check: "check"

@@ -1,0 +1,119 @@
+# PLUGINS NECESSÁRIOS PARA O SERVIDOR HG 1.7.10/1.8
+
+## PLUGINS OBRIGATÓRIOS (baixar e colocar na pasta plugins/)
+
+### 1. LuckPerms (Sistema de Permissões)
+- Arquivo: LuckPerms-Bukkit-5.4.102.jar
+- Download: https://luckperms.net/download
+- Função: Gerenciar grupos e permissões (/tag)
+
+### 2. Essentials (Comandos Básicos)
+- Arquivo: Essentials-2.x-SNAPSHOT.jar
+- Download: https://essentialsx.net/downloads.html
+- Função: Comandos básicos (/spawn, /tpa, /home, etc)
+
+### 3. EssentialsSpawn
+- Arquivo: EssentialsSpawn-2.x-SNAPSHOT.jar
+- Função: Sistema de spawn
+
+### 4. EssentialsChat
+- Arquivo: EssentialsChat-2.x-SNAPSHOT.jar
+- Função: Formatação do chat
+
+### 5. WorldGuard (Proteção de Áreas)
+- Arquivo: worldguard-legacy-6.2.jar
+- Download: https://dev.bukkit.org/projects/worldguard
+- Função: Proteger spawn e áreas importantes
+
+### 6. WorldEdit (Edição de Mundo)
+- Arquivo: worldedit-bukkit-6.1.5.jar
+- Download: https://dev.bukkit.org/projects/worldedit
+- Função: Comandos de construção (necessário para WorldGuard)
+
+### 7. Vault (API de Economia)
+- Arquivo: Vault.jar
+- Download: https://dev.bukkit.org/projects/vault
+- Função: Sistema de economia e permissões
+
+### 8. HungerGames Plugin
+- Arquivo: HungerGames.jar
+- Download: Buscar plugin específico para 1.7.10/1.8
+- Função: Sistema completo de Hunger Games
+
+## PLUGINS RECOMENDADOS
+
+### 9. CoreProtect (Log de Ações)
+- Arquivo: CoreProtect-2.17.5.jar
+- Função: Rastrear modificações no mundo
+
+### 10. LWC (Proteção de Baús)
+- Arquivo: LWC.jar
+- Função: Proteger baús e containers
+
+### 11. AntiCheat (Proteção contra Hacks)
+- Arquivo: NoCheatPlus.jar
+- Função: Detectar e prevenir cheats
+
+### 12. ProtocolLib (API)
+- Arquivo: ProtocolLib.jar
+- Função: API necessária para alguns plugins
+
+### 13. PlaceholderAPI (Placeholders)
+- Arquivo: PlaceholderAPI-2.11.3.jar
+- Função: Suporte a placeholders em mensagens
+
+## ARQUIVO JAR DO SERVIDOR
+
+### Spigot 1.7.10
+- Arquivo: spigot-1.7.10-R0.1-SNAPSHOT.jar
+- Renomear para: spigot-1.7.10.jar
+- Colocar na raiz do servidor (não na pasta plugins)
+
+## ESTRUTURA DE PASTAS
+
+```
+Servidor/
+├── spigot-1.7.10.jar
+├── start.bat
+├── server.properties
+├── bukkit.yml
+├── spigot.yml
+├── eula.txt
+├── plugins/
+│   ├── LuckPerms.jar
+│   ├── Essentials.jar
+│   ├── EssentialsSpawn.jar
+│   ├── EssentialsChat.jar
+│   ├── WorldGuard.jar
+│   ├── WorldEdit.jar
+│   ├── Vault.jar
+│   ├── HungerGames.jar
+│   ├── CoreProtect.jar
+│   ├── LWC.jar
+│   ├── NoCheatPlus.jar
+│   ├── ProtocolLib.jar
+│   ├── PlaceholderAPI.jar
+│   └── [pastas de configuração dos plugins]
+└── world/
+```
+
+## CONFIGURAÇÃO APÓS INSTALAÇÃO
+
+1. Inicie o servidor uma vez para gerar arquivos
+2. Execute comandos do arquivo setup-permissions.txt
+3. Configure arena de HG
+4. Teste todos os sistemas
+5. Configure proteções e permissões
+
+## COMPATIBILIDADE
+
+- Todos os plugins listados são compatíveis com 1.7.10/1.8
+- Versões específicas testadas e funcionais
+- Use apenas plugins com suporte a essas versões antigas
+
+## NOTAS IMPORTANTES
+
+- Baixe sempre de fontes oficiais
+- Verifique compatibilidade de versões
+- Faça backup antes de instalar novos plugins
+- Teste em servidor de desenvolvimento primeiro
